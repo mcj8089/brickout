@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#6fd0f5" />
+
+  <!-- Open Graph / Twitter Card 富媒体预览 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="pipygames.com" />
+  <meta property="og:title" content="BrickOut Farm — Smash bricks on the sunny farm!" />
+  <meta property="og:description" content="A cute cartoon farm take on the classic brick-breaking game. Slide the paddle, launch the ball, collect bonuses and clear 20 levels!" />
+  <meta property="og:url" content="https://pipygames.com/" />
+  <meta property="og:image" content="assets/images/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BrickOut Farm — Smash bricks on the sunny farm!" />
+  <meta name="twitter:description" content="A cute cartoon farm take on the classic brick-breaking game. 20 levels of sunny fun!" />
+  <meta name="twitter:image" content="assets/images/og-cover.png" />
+
+  <title>BrickOut Farm</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 背景层：cover 铺满整个视口，非 16:9 窗口下由 JS 同步为当前场景背景 -->
+  <div id="bg-layer"></div>
+
+  <!-- 加载/开屏层 -->
+  <div id="boot-screen" class="screen boot-screen">
+    <div class="boot-inner">
+      <div class="boot-logo">
+        <span class="boot-logo-text">BrickOut <em>Farm</em></span>
+        <span class="boot-logo-sub">pipygames.com</span>
+      </div>
+      <div class="boot-progress">
+        <div class="boot-bar"><div class="boot-bar-fill" id="boot-bar-fill"></div></div>
+        <div class="boot-percent" id="boot-percent">0%</div>
+      </div>
+      <div class="boot-health" id="boot-health"></div>
+    </div>
+  </div>
+
+  <!-- 游戏容器 -->
+  <div id="game-root">
+    <canvas id="game-canvas" width="1920" height="1080"></canvas>
+    <div id="game-ui" class="game-ui"></div>
+  </div>
+
+  <!-- 分享面板 -->
+  <div id="share-panel" class="share-panel hidden"></div>
+  <!-- 提示 Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- importmap：ES Module 运行时依赖 -->
+  <script type="importmap">
+{
+  "imports": {
+    "config/game.config.js": "./config/game.config.js?v=115",
+    "config/levels.js": "./config/levels.js?v=115",
+    "config/locales.js": "./config/locales.js?v=115",
+    "config/domains.config.js": "./config/domains.config.js?v=115",
+    "config/ads.config.js": "./config/ads.config.js?v=115",
+    "core/i18n.js": "./src/core/i18n.js?v=115",
+    "core/domain-lock.js": "./src/core/domain-lock.js?v=115",
+    "core/audio.js": "./src/core/audio.js?v=115",
+    "core/ads.js": "./src/core/ads.js?v=115",
+    "core/storage.js": "./src/core/storage.js?v=115",
+    "core/share.js": "./src/core/share.js?v=115",
+    "core/assets.js": "./src/core/assets.js?v=115",
+    "core/track.js": "./src/core/track.js?v=115",
+    "core/sdk.js": "./src/core/sdk.js?v=115",
+    "art/scene.js": "./src/art/scene.js?v=115",
+    "art/entities.js": "./src/art/entities.js?v=115",
+    "art/effects.js": "./src/art/effects.js?v=115",
+    "game/game.js": "./src/game/game.js?v=115",
+    "game/physics.js": "./src/game/physics.js?v=115",
+    "game/level.js": "./src/game/level.js?v=115",
+    "game/tutorial.js": "./src/game/tutorial.js?v=115",
+    "ui/ui.js": "./src/ui/ui.js?v=115",
+    "art/boss.js": "./src/art/boss.js?v=115"
+  }
+}
+</script>
+
+  <script type="module" src="./src/main.js?v=115"></script>
+</body>
+</html>

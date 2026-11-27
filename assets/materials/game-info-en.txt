@@ -1,0 +1,22 @@
+【Game Name】
+BrickOut Farm
+
+【Game Introduction】
+BrickOut Farm is a cartoon farm-style brick-breaking casual web game with a cute Western Q-version look. Set on a sunny cartoon farm, players move the paddle at the bottom to bounce the ball and smash through rows of farm-themed bricks, clearing 20 carefully designed levels before facing the final boss — QUEEN GRAIN, the Corn Queen.
+The game features an original Western cartoon farm art style: polished visuals, bright colors, and adorable rounded characters. All backgrounds, characters, UI and effects are original artwork, with fully designed background scenes and loading animation. The background music and all sound effects are AI-original compositions that respond to gameplay in real time.
+BrickOut Farm supports both desktop keyboard/mouse and mobile touch controls, with landscape/portrait rotation hints. It comes with auto-save progress, bilingual English/Chinese text, social sharing (share card + OG preview), and domain validation — ready to play out of the box with no installation required.
+
+【How to Play】
+- Goal: Clear all bricks in each level to advance. There are 20 levels total, with layouts and difficulty increasing progressively.
+- Desktop controls: Move the mouse left or right (or use the Arrow keys / A, D keys) to control the paddle. Press Space, Enter, or click the screen to launch the ball.
+- Mobile controls: Swipe left or right with your finger to move the paddle. Tap the screen to launch the ball.
+- Core mechanic: The ball bounces off bricks and adds to your score; catch the ball with the paddle to keep it in play. If the ball falls past the paddle you lose a life; losing all lives ends the level, with retry and progress saving available.
+- Special gameplay: Levels include special bricks such as iron blocks and bomb blocks. Smashing bricks can drop bonus items like Fire Ball, Shield, Rocket, Cannon, Heart, and Coins to power up your play.
+- Boss battle: Level 20 is the final boss fight — bounce the ball repeatedly to drain the Corn Queen's (QUEEN GRAIN) 3400 HP and win.
+- Other features: Press P or Esc to pause. Total score and level progress are saved automatically, so you can continue any time.
+
+【SEO Keywords】
+BrickOut Farm, brick breaker, brick breaking game, breakout game, casual game, farm game, cartoon farm, puzzle game, paddle game, arcade game, html5 game, web game, browser game, free online game, mobile game, iphone game, android game, 打砖块农场, 农场打砖块游戏
+
+【Category】
+Games > Casual Games > Brick Breaker / Puzzle Arcade
